@@ -1,0 +1,231 @@
+ <style>
+         @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap'); 
+         *{
+         margin:  0;
+         font-family: 'Roboto', Arial, sans-serif;
+         border:  border-box;
+ 
+         }
+     .touch:hover{
+     color:grey;
+     }
+         
+      .navbar{
+      
+      height:  80px;
+      background-color:  #0f1111;
+         color:  white;
+         display: flex;
+         flex-direction: row;
+         justify-content:space-between;
+         align-items:center;
+         
+         }
+    .logo {
+  display: flex;
+  align-items: center;
+   
+}
+
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+  font-size: 36px;
+  font-weight: 900;
+  font-family: 'Arial Black', Arial;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.logo-name {
+  display: block;
+  font-size: 22px;
+  font-weight: 200;
+  color:  white;
+}
+
+
+ 
+        .search {
+    display: flex;
+    align-items: center;
+    height:70%;
+    width: 350px;        /* overall search bar width */
+}
+
+.search input {
+font-size:1rem;
+ border-right:none;
+    width: 100%;         /* fills available space */
+    padding: 5px 10px;   /* adds inner spacing */
+  border-radius:50px;
+      border:none;
+}
+ .Health{
+        font-size:130%;
+        color:Orange;
+        gap:20px;
+        display: flex;
+         justify-content:space-between;
+        }
+        .Health  p {
+        font-weight: 100;
+        }
+        .login{
+        gap: 20px;
+        display:  flex;
+        margin-left:20px;
+        }
+      
+        .cart{
+    gap:10px;
+        display:flex;
+       justify-content:space-between;
+       align-items: center;
+        }
+        .cart-logo img{
+      
+        display:flex;
+            width: 38px;
+         }
+         .cart p{
+         margin-right:10px;
+         }
+         /*star-section*/
+       .star-section {
+    background-image: url("/home/user/Downloads/atlantas_banner.jpg");
+    background-size: cover;
+    background-position: center;   /* add this */
+    background-repeat: no-repeat;  /* add this */
+    height: 400px;
+    display:flex;
+    justify-content: center;
+    align-items:flex-end;
+}
+.star-msg{
+background-color:white;
+color:black;
+display:flex;
+height: 40px;
+justify-content:center;
+align-items:center;
+ width:80%;
+ margin-bottom:2px;
+} 
+.star-msg a{
+color:#007185;
+}
+ .title{
+ 
+display:flex;
+height: 80px;
+justify-content:center;
+align-items:center;
+ width:100%;
+   
+ margin-bottom:2px;
+ font-weight:bold;
+} 
+/* shopping section*/
+.shop-section{
+display: flex;
+flex-wrap:wrap;
+justify-content:space-evenly;
+background-color: #e2e7e6;
+}
+.box{
+ border:1px solid black;
+ height: 500px;
+ width: 23%;
+ background-color: white;
+ padding: 20px 0px 15px;
+ margin-top:15px;
+ 
+ }
+.box-img {
+  height: 400px;
+  background-size: cover;        
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  
+}
+ .box-content{
+ margin-left: 1rem;
+ margin-right: 1rem;
+ }
+ .box-content p{
+ color:#007185;
+ }
+ .switch{
+ display:flex;
+ height: 80px;
+ justify-content: center;
+ align-items: center;
+width:100%;
+ }
+ .view{
+ font-family:arial;
+ border-radius:10px;
+ padding-left:50px;
+  padding-right:50px;
+ background-color:black;
+ color:white;
+ }
+.scroll {
+  display: inline-block;
+  padding: 10px 50px;    
+  background-color: black;
+  color: white;
+  transition: padding 0.4s ease, background-color 0.4s ease, color 0.4s ease;
+}
+
+.scroll:hover{
+  padding: 12px 60px;           
+  background-color: #000000;
+  color: grey;
+}
+.scroll:active{
+ background-color:  white;
+  color: black;
+  }
+  .About h1{
+  display:flex;
+  justify-content:center;
+  align-content:center;
+  }
+  .About p{
+   
+   width:100%;
+     display:flex;
+  justify-content:center;
+  align-content:center;
+   }
+   .para p{
+   
+      padding-left:350px;
+      
+   width:50%;
+   }
+   .add{
+   font-family:Arial;
+   display:flex;
+   justify-content:space-evenly;
+   align-items:center;
+ 
+   }
+   .explore{
+      font-weight:100;
+      }
+      
+   .effect:hover {
+   color:grey
+ 
+  }
+     
+ </style>
